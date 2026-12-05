@@ -1,1 +1,32 @@
-[]
+[
+  {
+    "name": "Filestack MCP",
+    "category": "MCP Servers",
+    "purpose": "Upload, transform, OCR, convert and sign files for agents; 19 tools",
+    "documentation_url": "https://github.com/filestack/filestack-claude-plugin",
+    "spec_url": null,
+    "base_url": null,
+    "auth": "`apiKey`",
+    "pricing": "Unknown",
+    "endpoints": [],
+    "source": "Public APIs Directory",
+    "profile_status": "metadata_only",
+    "first_seen": "2026-12-05T00:33:54+00:00",
+    "last_seen": "2026-12-05T00:33:54+00:00"
+  },
+  {
+    "name": "Image Upload",
+    "category": "Photography",
+    "purpose": "Image Optimization",
+    "documentation_url": "https://apilayer.com/developers/suite",
+    "spec_url": null,
+    "base_url": null,
+    "auth": "`apiKey`",
+    "pricing": "Unknown",
+    "endpoints": [],
+    "source": "Public APIs Directory",
+    "profile_status": "metadata_only",
+    "first_seen": "2026-12-05T00:33:54+00:00",
+    "last_seen": "2026-12-05T00:33:54+00:00"
+  }
+]
