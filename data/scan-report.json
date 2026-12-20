@@ -1,12 +1,12 @@
 {
-  "scanned_at": "2026-12-20T19:46:32+00:00",
-  "total_records": 2783,
-  "new_records": 0,
+  "scanned_at": "2026-12-20T22:54:01+00:00",
+  "total_records": 2815,
+  "new_records": 32,
   "sources": [
     {
       "source": "Public APIs Directory",
       "status": "success",
-      "records": 2786
+      "records": 2818
     },
     {
       "source": "APIs.guru",
